@@ -1,10 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Data Viz Site</title>
+    <meta charset="UTF-8">
+    <title>My Crime Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 60%;
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .responsive-image {
+            width: 80%;
+            max-width: 800px;
+            height: auto;
+            display: block;
+            margin: 0 auto 40px auto;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 20px auto;
+            background-color: #0984e3;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #065fa1;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello World!</h1>
-    <p>This site will soon contain interactive data visualizations about crime in San Francisco.</p>
+
+    <h1>Hourly Crime Patterns</h1>
+    <p>This is our interactive visualization of crimes by hour.</p>
+
+    <div class="iframe-container">
+        <iframe src="Vis/plotlyplot.html"></iframe>
+    </div>
+
+    <h2>Relative Crime Ratios by Police District</h2>
+    <p>Heatmap showing P(crime|district) / P(crime) across districts.</p>
+
+    <img src="Images/Relative Crime Ratios by Police District.png" 
+         alt="Relative Crime Ratios" 
+         class="responsive-image">
+
+    <h2>SF Crime Dot Map</h2>
+    <p>Click the link below to open the interactive dot map:</p>
+    <a href="dotmap.html" class="button">View SF Crime Dot Map</a>
+
 </body>
 </html>
